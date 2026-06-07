@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Blood Matching Agent",
+  "description": "An automated multi-agent platform for blood request intake, donor scoring, wave management, and interactive response tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
